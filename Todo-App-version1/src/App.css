@@ -1,0 +1,11 @@
+h3{
+    font-weight: 700;
+    margin: 10px;
+    margin-bottom: 15px;
+}
+
+.row{
+    margin: 10px;
+    /* margin-bottom: 15px; */
+    text-align: left;
+}
